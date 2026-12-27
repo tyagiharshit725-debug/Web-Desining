@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Navigation Menu</title>
+
+    <style>
+        body {
+            font-family: Arial;
+        }
+
+        .container {
+            width: 580px;
+            height: 90px;
+            border: 1px solid black;
+            padding: 5px;
+        }
+
+        /* Block element */
+        .header {
+            display: block;
+            background-color: lightgray;
+            text-align: center;
+            padding: 8px;
+            font-size: 14px;
+        }
+
+        /* Inline element */
+        .header span {
+            display: inline;
+            color: red;
+        }
+
+        /* Inline-block navigation items */
+        .menu a {
+            display: inline-block;
+            padding: 5px;
+            margin: 3px 2px;
+            background-color: lightblue;
+            text-decoration: none;
+            color: black;
+            font-size: 12px;
+        }
+
+        /* Float property */
+        .menu2 a {
+            float: left;
+            padding: 5px;
+            margin: 3px 2px;
+            background-color: lightgreen;
+            text-decoration: none;
+            color: black;
+            font-size: 12px;
+        }
+
+        /* Clear property */
+        .clear {
+            clear: both;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="header">
+            My <span>Web</span> Navigation
+        </div>
+
+        <div class="menu">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Services</a>
+            <a href="#">Contact</a>
+        </div>
+
+        <div class="menu2">
+            <a href="#">Dashboard</a>
+            <a href="#">Profile</a>
+            <a href="#">Messages</a>
+            <a href="#">Logout</a>
+        </div>
+
+        <div class="clear"></div>
+
+    </div>
+
+</body>
+</html>
